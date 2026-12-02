@@ -2,7 +2,7 @@
 name: novel-expert-team
 description: >-
   中文长篇网文「AI
-  写长篇专家团」总编调度技能：把一部面向番茄、七猫、晋江、盐言故事（知乎盐选）、阅文（起点、QQ阅读、红袖）的长篇，从需求分析、平台与赛道选择、世界观、人物、大纲节奏、章纲、正文、一致性档案、审校去AI腔、合规审核，一直做到平台发布包和更新计划，拆给
+  写长篇专家团」总编调度技能：把一部面向番茄、七猫、晋江、盐言故事（知乎盐选）、阅文（起点、QQ阅读、红袖）的长篇，从需求分析、平台与赛道选择、世界观、人物、大纲节奏、章纲、正文、一致性档案、审校去腔、合规审核，一直做到平台发布包和更新计划，拆给
   9 位专家分阶段并行或串行执行，统一任务拆解单、交接单、审核单、退回规则和人工确认点；每一步调用 long-story-craft
   的对应步骤、模板和脚本。先按平台 AI 政策分档，决定 AI 能做到哪一步（晋江只做要素、粗纲、校对；阅文正文须作者本人写；番茄、七猫要如实勾选 AI
   声明）。用户说组建专家团、多专家协作写长篇、按某平台开书、给番茄或晋江做一本书、做发布包、排更新计划、平台适配、专家分工、总编调度、专家团接着写时使用。只写单章、改一段、问写法时直接用
@@ -22,15 +22,15 @@ description: >-
 
 | 专家 | 卡片 | 唯一负责 | 调 LNW |
 |---|---|---|---|
-| 市场与平台策划 | references/expert-market.md | 平台、赛道、书名简介标签、单章字数与更新节奏 | 第 1 步，genre-playbook |
-| 世界观设定 | references/expert-world.md | 01-设定集 | 第 2 步 |
-| 人物 | references/expert-character.md | 02-人物卡、承诺人物、道具梗 | 第 3 步 |
-| 大纲与节奏 | references/expert-outline.md | 03-大纲、接力表、章纲 | 第 4、5 步 |
+| 平台策划 | references/expert-market.md | 平台、赛道、书名简介标签、单章字数与更新节奏 | 第 1 步，genre-playbook |
+| 世界设定 | references/expert-world.md | 01-设定集 | 第 2 步 |
+| 人物设计 | references/expert-character.md | 02-人物卡、承诺人物、道具梗 | 第 3 步 |
+| 大纲节奏 | references/expert-outline.md | 03-大纲、接力表、章纲 | 第 4、5 步 |
 | 正文主笔 | references/expert-writer.md | chapters/ 正文 | 第 6 步 |
-| 一致性与设定档案 | references/expert-continuity.md | state/ 全部账本、读档包、长线报警 | 第 0 步读档、第 7 步 |
-| 审校与去AI腔 | references/expert-editor.md | 问题清单、罗盘五维体检 | 第 8 步 |
-| 合规与审核风险 | references/expert-compliance.md | 风险自检、AI 档位核对、AI 使用记录 | 第 1 步风险自检 |
-| 运营发布策划 | references/expert-publish.md | 发布包、更新计划（不代发） | — |
+| 设定档案 | references/expert-continuity.md | state/ 全部账本、读档包、长线报警 | 第 0 步读档、第 7 步 |
+| 审校去腔 | references/expert-editor.md | 问题清单、罗盘五维体检 | 第 8 步 |
+| 合规审核 | references/expert-compliance.md | 风险自检、AI 档位核对、AI 使用记录 | 第 1 步风险自检 |
+| 发布运营 | references/expert-publish.md | 发布包、更新计划（不代发） | — |
 
 每张卡写了身份、职责、方法论、可用工具、输入输出、质量门槛、禁止事项。切到某专家干活前先读它的卡。
 
@@ -56,7 +56,7 @@ description: >-
 
 ### 3. 专家匹配与调度模式
 - 单专家：改简介 → 市场；体检 → 审校；查设定矛盾 → 档案。
-- 并行：同一前置交付后互不依赖的活，例如立项卡确认后，世界观 ∥ 人物 ∥ 合规初审。
+- 并行：同一前置交付后互不依赖的活，例如立项卡确认后，世界设定 ∥ 人物设计 ∥ 合规审核。
 - 流水线：有依赖必须等上游交付。完整依赖图、各任务类型的标准编排见 references/pipeline.md。
 
 ### 4. 阶段规划
