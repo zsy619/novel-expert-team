@@ -6,7 +6,7 @@
 ## 三条纪律（所有专家）
 
 1. **来源编号不混用**：词库的 S##/KB 无来源对照表，无法核实；它们不同于平台分册的 S1–S40，也不同于 platform-matrix.md 的 [F1][Q1][J1][Y1][R1]–[R4]。
-2. **平台数字只认 platform-matrix.md**：签约、分成、全勤、推荐位等带数字的词条，词库口径只作线索；规则以 platform-matrix.md 带来源的条目为准，查不到写「未核实」，社区口径写「社区说法」，不写成平台规则。
+2. **平台数字只认 platform-matrix.md**：签约、分成、全勤、推荐位等带数字的词条，词库口径只作线索；规则以 platform-matrix.md 带来源的条目为准。词库里带数字的平台词条，平台分册（01 平台策划）已用官方来源核实的，LSC platform-ops.md 写成「平台S##（页面日期）」（与「词库S##」是两套编号，对照见 LSC references/glossary/sources-pt.md）；查不到的写「未核实」，社区口径写「社区说法」，都不写成平台规则。
 3. **未核实就是未核实**：「失踪人口」「回收率」等只作术语说明，不得写成规则或达标线。
 
 ## 按专家
@@ -27,4 +27,4 @@
 
 - 潜台词、转场、流水账不是词库词头，只来自正文主笔分册，在 writing-craft.md；用法说明与出处编号保留。
 - 出版与版权类词、短篇类词条在 short-story-craft 的 references/glossary-index.md；本团队只做长篇。
-- 平台策划分册本身没有并入 LSC 词表；平台事实以 platform-matrix.md 为准。
+- 平台策划分册的词条没有并入 LSC 词表，只有它的来源表（sources-pt.md）供回查；平台事实以 platform-matrix.md 为准。

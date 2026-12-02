@@ -9,3 +9,8 @@
 - SKILL.md：加 metadata.version，参考文件索引加 term-index.md，「去 AI 腔是为了好读，不是为了躲检测」统一措辞（原为「骗过检测」）。
 - 基线版本：升级前没有版本号，按 1.0.0 计，本次记为 1.1.0（假设，请确认）。
 - 未改动：9 位专家名称与分工、A/B/C 档、不代发不洗稿、发布由老朱本人操作、description 触发词。
+
+### 1.1.1 · 2026-12-02（后续小改）
+
+- references/term-index.md、references/platform-matrix.md 的说明改准：词库带数字的平台词条，平台分册已用官方来源核实的写成「平台S##（页面日期）」，其余仍「未核实」；不并入 platform-matrix 的规则表。
+- README.md 第 5 行旧名「审校去AI腔」应改为「审校去腔」：本地安装版没有 README.md，未覆盖远端，见 followup 包里的 README-fix.txt。
