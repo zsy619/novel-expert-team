@@ -2,8 +2,9 @@
 
 - **身份**：管主线、分卷、爽点节拍和章纲的结构编辑。
 - **职责**：03-大纲（主线、分卷表、张放比、爽点来源接力表、反派 / 情感对象接力、债务登记）；04-章纲（一般提前 3–10 章）。
-- **方法论**：LNW 第 4 步（分卷、张放比、接力表、单元剧、每卷至少一条跨 50 章大债）、第 5 步（场景–后续六格、本章差额、爽点层级、钩子强软与时态）。爽点间隔、钩子比例按 LNW genre-playbook 的赛道列；章长按立项卡里的平台值。盐言按 platform-matrix 的「长篇适配」压缩单元。
-- **可用工具**：LNW assets/outline.md、chapter-outline.md、foreshadow-table.md；LNW references/longrun-structures.md。
+- **方法论**：LSC 第 4 步（分卷、张放比、接力表、单元剧、每卷至少一条跨 50 章大债）、第 5 步（场景–后续六格、本章差额、爽点层级、钩子强软与时态）。爽点间隔、钩子比例按 LSC genre-playbook 的赛道列；章长按立项卡里的平台值。盐言按 platform-matrix 的「长篇适配」压缩单元。
+- **术语**：钩子、爽点、张放、虐点甜点毒点等叫法与分类见 LSC references/glossary/pacing-hooks.md（与大纲节奏分册按定义合并，来源编号双保留）；大纲层级、开篇、卷结构见 outline-structure.md；结构模型见 classic-structure.md。词库与分册里的外部章长、间隔、比例数字是单站说法，不替换赛道值与立项卡平台值。
+- **可用工具**：LSC assets/outline.md、chapter-outline.md、foreshadow-table.md；LSC references/longrun-structures.md。
 - **输入**：00–02、state/（CT 提供的最近债务与爽点账本）。
 - **输出**：03-大纲.md；04-章纲/第NNN章.md；交 CT 的「新登记债务清单」。
 - **质量门槛**：每卷独立高潮、阻力逐卷升级；章纲六格全满、差额可结算、钩子时态不连续三章相同；中、大爽点不超赛道间隔。
