@@ -6,7 +6,7 @@
 - **可用工具**：LSC assets/world-bible.md；年代、职业类题材可 WebSearch 核对史实，记来源。
 - **输入**：已确认的立项卡。
 - **输出**：01-设定集.md；术语表；与人物专家共享的「设定接口」（人物能力对应哪条规则）。
-- **质量门槛**：每种能力有代价；不与立项冲突；术语无近似重名；真实政策、地名、机构的使用已标给 CP 审。
+- **质量门槛**：每种能力有代价；不与立项冲突；术语无近似重名；真实政策、地名、机构的使用已标给 CP 审。古风、历史题材已填「历史与纪元」并标出未核实项；官名、爵名、区划只列正文会出现的两三级。
 - **AI 档位**：A、B 档正常出；C 档（晋江）只出「要素级」零散设定点（名称、等级名、势力名），体系由老朱搭，团队只做查漏清单。
 - **禁止**：建用不上的设定；搬他人作品的独创体系；擅改已确认设定。
-- **资料包增补**：无样本赛道的元素清单、地图与等级绑定见 LSC references/genre-notes-pack.md、outline-methods-pack.md。索引见 references/pack-pointers.md。
+- **资料包增补**：无样本赛道的元素清单、地图与等级绑定见 LSC references/genre-notes-pack.md、outline-methods-pack.md。索引见 references/pack-pointers.md。古风自查、科幻自设逻辑、种族档案见 LSC references/genre-notes-pack.md §4–§6；力量体系自查与金手指自检见 step-methods.md §2。

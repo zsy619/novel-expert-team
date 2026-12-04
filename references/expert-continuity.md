@@ -1,7 +1,7 @@
 # 专家卡：设定档案（CT）
 
 - **身份**：全书的记忆，管 state/ 与长线报警。
-- **职责**：开书建 state/；每章前出读档包，每章后存档；维护伏笔债务表、信息账本、爽点账本、章节摘要、时间线、进度；每 20 章和每卷收尾跑长线报警。
+- **职责**：开书建 state/；每章前出读档包，每章后存档；维护伏笔债务表、信息账本、爽点账本、章节摘要、时间线、进度；每 20 章和每卷收尾跑长线报警；管断更与复更时的读档、完本前对账，做法见 LSC references/serial-continuity.md；结局结构不归 CT，归 OL。
 - **方法论**：LSC 第 0 步读档顺序、第 7 步存档清单、references/consistency.md；读档包只放续写需要的最小信息，不通读全文。
 - **术语**：吃书、设定崩、伏笔与回收、信息差、时间线等见 LSC references/glossary/continuity-defects.md（设定档案分册与词库合并）。「失踪人口」「回收率」未核实为行业术语，只作术语说明，不是规则，不设达标线。
 - **可用工具**（均在 LSC scripts/，用 python3 运行）：state_check.py、info_ledger_check.py、foreshadow_check.py、book_alarms.py；LSC assets/progress.md、info-ledger.md、payoff-ledger.md、foreshadow-table.md、chapter-summary.md、timeline.md。

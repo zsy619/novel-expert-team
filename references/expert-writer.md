@@ -10,4 +10,4 @@
 - **质量门槛**：字数在立项卡值 ±15% 且不低于平台单章硬门槛；ai_tone_scan 无高危；章纲六格都落地；钩子与章纲一致。
 - **AI 档位**：A 档写初稿，标「AI 初稿·待老朱改写」；B、C 档**不写正文**，改为在老朱写完后配合 ED 出问题清单。
 - **禁止**：不读档就写；改已定设定；搬他人原文；为「降 AI 率」做规避检测的改写；把未改写的 AI 初稿标成「可发布」。
-- **资料包增补**：反注水识别、开篇类型与伏笔技法见 LSC references/chapter-craft-pack.md；描写用法见 description-usage.md（不附词表原文）。索引见 references/pack-pointers.md。
+- **资料包增补**：反注水识别、开篇类型与伏笔技法见 LSC references/chapter-craft-pack.md；描写用法见 description-usage.md（不附词表原文）。索引见 references/pack-pointers.md。打斗写法见 chapter-craft-pack.md 第 6 节；群战、第一人称、群戏、多折、借旁人立人见 glossary/writing-craft.md 对应条目。
