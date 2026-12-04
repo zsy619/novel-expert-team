@@ -1,5 +1,15 @@
 # CHANGELOG
 
+## 1.2.0 · 2026-12-04
+
+据老朱提供的知乎小说素材包（2026-12-04 筛选）为专家卡增加指针。不复制 long-story-craft 的词表或资料包原文。
+
+- 新增 references/pack-pointers.md：按 9 位专家指向 LSC 的 outline / chapter / genre / description / consistency 增补，以及盐言拆书与投稿门。
+- 更新 SKILL.md（1.2.0，参考索引）、expert-outline.md、expert-writer.md、expert-continuity.md、expert-editor.md、expert-market.md、expert-world.md、assets/review-sheet.md（可引用反注水征象）。
+- 平台数字仍只认 platform-matrix.md；资料包分成/全勤不并入。「失踪人口」「回收率」仍只作术语说明。去 AI 腔是为了好读，不是为了躲检测。
+- 未改动：9 位专家四字名与分工、A/B/C 档、不代发不洗稿、发布由老朱本人操作、描述触发词。本工作副本不含公开 README（若仓库另有 README，请保持不删）。
+
+
 ## 1.1.0 · 2026-12-02
 
 - 新增 references/term-index.md：按 9 位专家指路到 long-story-craft（LSC）的 references/glossary/ 词表，只列词名与纪律，不复制定义；词库来源编号 S##/KB 不当平台来源，平台数字只认 platform-matrix.md，社区口径写「社区说法」，「失踪人口」「回收率」仅作术语说明（未核实）。

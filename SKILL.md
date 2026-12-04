@@ -1,8 +1,8 @@
 ---
 name: novel-expert-team
 metadata:
-  version: "1.1.1"
-  updated: "2026-12-02"
+  version: "1.2.0"
+  updated: "2026-12-04"
 description: >-
   中文长篇网文「AI
   写长篇专家团」总编调度技能：把一部面向番茄、七猫、晋江、盐言故事（知乎盐选）、阅文（起点、QQ阅读、红袖）的长篇，从需求分析、平台与赛道选择、世界观、人物、大纲节奏、章纲、正文、一致性档案、审校去腔、合规审核，一直做到平台发布包和更新计划，拆给
@@ -94,6 +94,7 @@ description: >-
 |---|---|
 | references/pipeline.md | 排阶段、定依赖、写交接、退回与确认点 |
 | references/term-index.md | 专家遇到行业词、病症词、落笔词、AI 腔词句时：按专家指到 LSC 的 references/glossary/ 词表（只指路，不抄定义） |
+| references/pack-pointers.md | 资料包增补按专家指路到 LSC（或盐言）对应分册，不复制词表（2026-12-04） |
 | references/platform-matrix.md | 选平台、定 AI 档位、定章长与更新节奏、查红线 |
 | references/expert-market.md、expert-world.md、expert-character.md、expert-outline.md、expert-writer.md | 派对应专家前 |
 | references/expert-continuity.md、expert-editor.md、expert-compliance.md、expert-publish.md | 派对应专家前 |

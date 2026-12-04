@@ -14,6 +14,7 @@
 
 - `SKILL.md`：总编调度技能正文
 - `references/`：平台矩阵、流水线、各专家职责卡
+- `references/pack-pointers.md`：资料包增补按专家指向 long-story-craft（及盐言）对应分册
 - `assets/`：任务拆解单、交接单、审核单、发布包、AI 使用记录模板
 - `examples/`：开书、续写、以及对抗性请求（洗稿、代发、隐瞒 AI）的拒绝示例
 
