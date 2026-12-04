@@ -1,5 +1,11 @@
 # CHANGELOG
 
+## 1.2.1 · 2026-12-04
+
+据 🔍 审校去腔对审校与去 AI 腔改动的逐条核对（0 条 P0/P1，4 条 P2，8 条 P3）修订。去 AI 腔是为了好读，不是为了躲检测。
+
+- expert-editor.md、pack-pointers.md 补指向 LSC description-usage.md 与 step-methods §8；写明 C 档对反注水征象只指出。review-sheet.md 写明严重度用高/中/低，盐言项目用 P0–P3，两套不换算。
+
 ## 1.2.0 · 2026-12-04
 
 据老朱提供的知乎小说素材包（2026-12-04 筛选）为专家卡增加指针。不复制 long-story-craft 的词表或资料包原文。

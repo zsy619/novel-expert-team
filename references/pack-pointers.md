@@ -12,7 +12,7 @@
 | 大纲节奏 | LSC references/outline-methods-pack.md、chapter-craft-pack.md 第 1–4 节 | 九线是可选检查，不是必写公式；「后宫」不是义务；数字不改赛道默认值 |
 | 正文主笔 | LSC references/chapter-craft-pack.md、description-usage.md | 反注水识别；描写用法；不搬词汇表原文 |
 | 设定档案 | LSC references/consistency.md「资料包增补」；chapter-craft-pack.md 第 3 节 | 「失踪人口」「回收率」不是规则或达标线；不采用「作者也不知道用途的道具」 |
-| 审校去腔 | LSC references/chapter-craft-pack.md 第 4–5 节；审核单可在问题清单里引用反注水征象 | 五道门名称不变；去 AI 腔是为了好读，不是为了躲检测 |
+| 审校去腔 | LSC references/chapter-craft-pack.md 第 4–5 节、description-usage.md、step-methods.md §8；审核单可在问题清单里引用反注水征象 | 五道门名称不变；征象不按条数定级；C 档只指出不改写；去 AI 腔是为了好读，不是为了躲检测 |
 | 合规审核 | 无新增平台数字；资料包的审核旧文、屏蔽字表、渠道名单不采用 | 仍以风险自检和平台现行规则为准 |
 | 发布运营 | 无。资料包的投稿渠道和编辑联系方式视为过时 | 发布仍由老朱本人操作，团队只出发布包 |
 

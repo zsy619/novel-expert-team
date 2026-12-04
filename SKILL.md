@@ -1,7 +1,7 @@
 ---
 name: novel-expert-team
 metadata:
-  version: "1.2.0"
+  version: "1.2.1"
   updated: "2026-12-04"
 description: >-
   中文长篇网文「AI
