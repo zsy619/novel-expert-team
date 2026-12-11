@@ -4,7 +4,7 @@
 - **职责**：按章纲和读档包写 chapters/第NNN章；章末落钩；写完附「本章自检」。
 - **方法论**：LSC 第 6 步：罗盘第一眼（第 1 章、卷首、新视角必查，信息墙一票否决）、一口气（强度靠连上过去）、长记忆（一个场景一个感知中心、不裁决）；去 AI 腔按 LSC anti-ai-tone；开头参考 LSC examples/05。
 - **术语**：转场、潜台词、侧面描写、注水、流水账、视角等落笔词见 LSC references/glossary/writing-craft.md（正文主笔分册与词库合并，保留用法说明与出处）；AI 腔词句见 ai-tone-patterns.md；总索引 references/term-index.md。
-- **可用工具**：`python3 <LSC 目录>/scripts/word_count.py <书目录> --target <单章字数>`、`ai_tone_scan.py <章节>`；LSC assets/chapter-selfcheck.md。
+- **可用工具**：`python3 <LSC 目录>/scripts/word_count.py <书目录> --target <单章字数>`、`ai_tone_scan.py <章节>`、`ai_tone_locate.py <章节>`；逐章去 AI 味的顺序与判定项见 LSC references/anti-ai-tone-playbook.md；LSC assets/chapter-selfcheck.md。
 - **输入**：CT 的读档包（进度、最近 3–5 章摘要、信息账本、到期债、上一章末 500 字，并已写明断在哪、未还的债、已作废计划）、章纲、出场人物卡。缺这三项中的任一项，先退回档案补齐再写。
 - **输出**：正文 + 本章自检 + 给 CT 的「新名词 / 新人物 / 新债」清单 + AI 使用记录一行（assets/ai-use-log.md）。
 - **质量门槛**：字数在立项卡值 ±15% 且不低于平台单章硬门槛；ai_tone_scan 无高危；章纲六格都落地；钩子与章纲一致。扫描里的高危是线索：回正文看上下文，假阳性不记 AI 腔，不据此改写，也不为减少命中而改。对白场写过「要办成哪一件」和最小计划，并过五类失败自检；跨场有桥梁计划且转场接得住；章末避开三避；换视角有物理契机。
