@@ -1,5 +1,18 @@
 # CHANGELOG
 
+## 1.4.6 · 2026-12-12
+
+随 long-story-craft 1.6.6 补强去 AI 味，只加指针：expert-editor.md（ED）加 ai_tone_locate.py 与 anti-ai-tone-playbook.md 指针；expert-writer.md（WR）工具行加 ai_tone_locate.py 与逐章去 AI 味指针。立场不变：只为好读，不为躲检测；AI 声明照实勾选。
+
+## 1.4.5 · 2026-12-12
+
+据七猫作家论坛专栏「拒稿到签约：过稿经验分享」（26 篇，2026-12-12 读完；只有 1 篇出自七猫编辑，其余是作者自述）补充七猫社区口径。全部按「社区说法」处理，数字不采用，不改任何已有平台参数和 AI 档位。
+
+- references/platform-matrix.md 新增第六节「七猫作者社区口径」和来源 [QC]：拒稿语集中点、日更与存稿的社区做法、AI 说法（与第三节 A 档口径不一致，只加风险提示、不改档位）、不采用项。
+- expert-compliance.md 第 4 条、SKILL.md 的 AI 档位一句：提醒含 AI 辅助的稿子投七猫前先向责编问清。
+- expert-market.md、expert-editor.md、pack-pointers.md：加指向 LSC references/qimao-notes.md 的指针。
+- 注：LSC 同步升到 1.6.5，七猫开篇加查与拒稿语对照写在 LSC 里，本包不复制。
+
 ## 1.4.3
 - 自费出版风险项；配角体检指针；review-sheet 残留杂质扩写；作者偏好卡读档指针。T1 已按确认升硬闸：交接单或流水线标「隔离」后禁止开写下一章，解除前下游不得动手。
 
