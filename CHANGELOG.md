@@ -1,5 +1,10 @@
 # CHANGELOG
 
+## 1.5.0 · 2026-12-20
+- 新增 `scripts/handoff_verify.py`：纯 Python 3 标准库交接契约与联合门禁校验脚本，自动核验交接单必填项、拦截「隔离/阻塞却标通过」的状态漂移，并可选联动扫描待审章节 P0 级 AI 痕迹与格式残留，实现默认拒稿（`APPROVE / REJECT`）。
+- 新增 `references/handoff-and-adversarial-review.md`：固化交接防漂移契约、对抗式审稿门槛（0 P0 + 0 P1 放行）与 `long-story-craft` v1.7.0 对齐说明。
+- 更新 `SKILL.md` 至 v1.5.0。
+
 ## 1.4.6 · 2026-12-12
 
 随 long-story-craft 1.6.6 补强去 AI 味，只加指针：expert-editor.md（ED）加 ai_tone_locate.py 与 anti-ai-tone-playbook.md 指针；expert-writer.md（WR）工具行加 ai_tone_locate.py 与逐章去 AI 味指针。立场不变：只为好读，不为躲检测；AI 声明照实勾选。
