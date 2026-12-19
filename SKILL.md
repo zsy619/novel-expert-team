@@ -1,7 +1,7 @@
 ---
 name: novel-expert-team
 metadata:
-  version: "1.5.0"
+  version: "1.6.0"
   updated: "2026-12-20"
 description: >-
   长篇网文专家团总编调度：按平台AI档位把开书到发布包拆给九位专家，统一任务单、交接、审核与确认点；方法外委long-story-craft。用户说组建专家团、按番茄/晋江开书、专家团接着写、做发布包时使用。单章改写用long-story-craft；短篇用short-story-craft。不代发、不洗稿、不帮隐瞒AI。
@@ -90,7 +90,7 @@ description: >-
 | 文件 | 何时读 |
 |---|---|
 | references/pipeline.md | 排阶段、定依赖、写交接、退回与确认点 |
-| references/handoff-and-adversarial-review.md | 多专家交接防漂移契约、对抗式审稿（默认拒稿）与 LSC v1.7.0 联合门禁 |
+| references/handoff-and-adversarial-review.md | 多专家交接防漂移契约、对抗式审稿（默认拒稿）与 LSC v1.8.0 联合门禁与 50 分去 AI 味红线 |
 | scripts/handoff_verify.py | 校验交接单必填契约、阻断状态冲突并联动扫描待审章节 P0 AI 痕迹 |
 | references/term-index.md | 专家遇到行业词、病症词、落笔词、AI 腔词句时：按专家指到 LSC 的 references/glossary/ 词表（只指路，不抄定义） |
 | references/pack-pointers.md | 资料包增补按专家指路到 LSC（或盐言）对应分册，不复制词表（2026-12-04）。2026-12-05 第一节方法在各专家卡与交接／审核模板 |
@@ -102,3 +102,7 @@ description: >-
 | examples/01-fanqie-male-new-book.md | 番茄男频开书全流程 |
 | examples/02-jjwxc-female-continue-chapter.md | 晋江女频续写第 N 章（C 档） |
 | examples/03-adversarial-wash-post-hide-ai.md | 要求洗稿、代发、隐瞒 AI |
+
+### 新增：去 AI 味先体检后改写与 50 分红线（v1.6.0）
+- 主笔（WR）交稿前先出改前体检（LSC `five_gates_check.py --deai50-only`），交接单「已跑脚本及结果」写明 50 分评分与声线锚点；审校（ED）对抗审稿时核对。
+- 放行前运行 `python3 scripts/handoff_verify.py <交接单.md> --chapter <章节.md> --voice-ref <改前稿> --require-deai-report`：待审章节 50 分评分未过红线（总分 <40 或任一维 <7），或交接单缺改前体检记录，结论为 `REVIEW`（退出码 3），退回主笔定向重写后复测，不得直接当通过。详见 references/handoff-and-adversarial-review.md 第三节。

@@ -1,5 +1,10 @@
 # CHANGELOG
 
+## 1.6.0 · 2026-12-20
+- 升级 `scripts/handoff_verify.py`：`--chapter` 联动待审章节 50 分去 AI 味评分卡与声线保真对比（`--voice-ref`），未过红线记 P1；新增 `--require-deai-report` 核对交接单是否附改前体检；新增结论 `REVIEW`（退出码 3）；对齐 LSC 版本改为 v1.8.0；既有 P0/P1 判定与退出码保持兼容。
+- `references/handoff-and-adversarial-review.md` 新增第三节：主笔自检先体检后改写、交接单记录体检结果、对抗审稿 50 分红线闸门。
+- 更新 `SKILL.md` 至 v1.6.0。
+
 ## 1.5.0 · 2026-12-20
 - 新增 `scripts/handoff_verify.py`：纯 Python 3 标准库交接契约与联合门禁校验脚本，自动核验交接单必填项、拦截「隔离/阻塞却标通过」的状态漂移，并可选联动扫描待审章节 P0 级 AI 痕迹与格式残留，实现默认拒稿（`APPROVE / REJECT`）。
 - 新增 `references/handoff-and-adversarial-review.md`：固化交接防漂移契约、对抗式审稿门槛（0 P0 + 0 P1 放行）与 `long-story-craft` v1.7.0 对齐说明。
