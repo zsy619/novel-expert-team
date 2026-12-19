@@ -1,6 +1,6 @@
 # 多专家交接防漂移契约与对抗式审稿门禁
 
-> 更新日期：2026-12-20。本规范与 `long-story-craft` v1.7.0 对齐，配套脚本 `scripts/handoff_verify.py`。
+> 更新日期：2026-12-20。本规范与 `long-story-craft` v1.8.0 对齐，配套脚本 `scripts/handoff_verify.py`。
 
 ## 一、交接防漂移契约（Handoff Contract）
 
@@ -19,3 +19,17 @@
   python3 scripts/handoff_verify.py <交接单.md> --chapter <章节.md>
   ```
   检出任何 P0 级 AI 腔、格式残留或状态冲突即自动 `REJECT`，退回主笔返修；永不自动发布、永不帮隐瞒 AI。
+
+## 三、去 AI 味：先体检后改写与 50 分红线（v1.6.0）
+
+方法来源（只取思路，已本地化为中文小说口径）：blader/humanizer、op7418/Humanizer-zh、hardikpandya/stop-slop、petergyang/no-ai-slop、conorbronsdon/avoid-ai-writing。
+
+1. **主笔自检（WR）**：交稿前先体检、后改写。先跑 LSC 五道门脚本的 `--deai50-only`，记录 50 分评分卡与声线锚点；只针对弱项维度定向改写，保留作者声线；改后带 `--voice-ref <改前稿>` 复测，最多 2 轮。
+2. **交接单**：在「已跑脚本及结果」写明「去AI味体检：改前 X/50 → 改后 Y/50；声线保真：是/否」。
+3. **对抗审稿（ED）闸门**：
+   ```bash
+   python3 scripts/handoff_verify.py <交接单.md> --chapter <章节.md> --voice-ref <改前稿> --require-deai-report
+   ```
+   - 退出码 0 = APPROVE；1 = REJECT（有 P0）；3 = REVIEW（50 分去 AI 味红线未过，或交接单缺改前体检）。REVIEW 退回主笔定向重写，或列明留待老朱拍板的理由，不得直接当通过。
+   - 其他 P1 仍只作提示，退出码与 v1.5.0 相同。
+4. 分数是线索，不是判决；不得为提分磨平作者有辨识度的笔法。去 AI 味只为好读，不为躲检测；AI 声明照实勾选。
