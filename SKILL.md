@@ -1,7 +1,7 @@
 ---
 name: novel-expert-team
 metadata:
-  version: "1.6.0"
+  version: "1.6.1"
   updated: "2026-12-20"
 description: >-
   长篇网文专家团总编调度：按平台AI档位把开书到发布包拆给九位专家，统一任务单、交接、审核与确认点；方法外委long-story-craft。用户说组建专家团、按番茄/晋江开书、专家团接着写、做发布包时使用。单章改写用long-story-craft；短篇用short-story-craft。不代发、不洗稿、不帮隐瞒AI。
@@ -95,6 +95,7 @@ description: >-
 | references/term-index.md | 专家遇到行业词、病症词、落笔词、AI 腔词句时：按专家指到 LSC 的 references/glossary/ 词表（只指路，不抄定义） |
 | references/pack-pointers.md | 资料包增补按专家指路到 LSC（或盐言）对应分册，不复制词表（2026-12-04）。2026-12-05 第一节方法在各专家卡与交接／审核模板 |
 | references/platform-matrix.md | 选平台、定 AI 档位、定章长与更新节奏、查红线 |
+| references/fanqie-writer-academy.md | 主平台或备选为番茄：平台策划出书名简介标签、黄金三章、签约与推荐验证期排期、低质与 AI 合规加查（v1.6.1） |
 | references/expert-market.md、expert-world.md、expert-character.md、expert-outline.md、expert-writer.md | 派对应专家前 |
 | references/expert-continuity.md、expert-editor.md、expert-compliance.md、expert-publish.md | 派对应专家前 |
 | assets/task-plan.md、handoff.md、review-sheet.md | 规划、交接、验收 |

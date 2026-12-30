@@ -1,5 +1,10 @@
 # CHANGELOG
 
+## 1.6.1 · 2026-12-30
+- 据番茄作家课堂（https://fanqienovel.com/writer/zone/tutorial）五个栏目 314 篇公开文章及课堂内链的平台公告，新增 `references/fanqie-writer-academy.md`：平台策划加查（短故事形态、选题、书名简介标签、多书名）、黄金三章、签约与推荐验证期排期、低质与 AI 合规加查。
+- `references/platform-matrix.md` 新增第七节「番茄作家课堂补充」，只补充番茄口径，不改前六节参数和 AI 档位。
+- `references/expert-market.md` 末尾加指针。`SKILL.md` 文件表加入口，版本升至 1.6.1。
+
 ## 1.6.0 · 2026-12-20
 - 升级 `scripts/handoff_verify.py`：`--chapter` 联动待审章节 50 分去 AI 味评分卡与声线保真对比（`--voice-ref`），未过红线记 P1；新增 `--require-deai-report` 核对交接单是否附改前体检；新增结论 `REVIEW`（退出码 3）；对齐 LSC 版本改为 v1.8.0；既有 P0/P1 判定与退出码保持兼容。
 - `references/handoff-and-adversarial-review.md` 新增第三节：主笔自检先体检后改写、交接单记录体检结果、对抗审稿 50 分红线闸门。

@@ -40,3 +40,7 @@
   清单交给总编汇总；重投/新建作品等操作仍须老朱亲口授权。不承诺改完能过。规格项不代替叙事侧对照。
 - **禁止**：编造平台数据、榜单、读者画像数字；书名简介擦边；照搬他人书名；替老朱决定主平台（只能推荐）。
 - **资料包增补**：书名与简介检查见 LSC references/outline-methods-pack.md 第 5 节（社区说法）；不采用资料包的点击或推荐承诺，字数限制以平台公开页为准。索引见 references/pack-pointers.md。
+
+## 番茄作家课堂（v1.6.1）
+
+- 主平台或备选为番茄时，出书名、简介、标签候选和平台对比前，加读 `references/fanqie-writer-academy.md` 第 1 节，以及 `references/platform-matrix.md` 第七节。
