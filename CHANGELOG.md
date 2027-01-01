@@ -1,5 +1,10 @@
 # CHANGELOG
 
+## 1.7.0 · 2027-01-01
+- 萃取 oh-story（https://github.com/zenstory-ai/oh-story，commit `8db1929088b7aa46714470a4cf460ae01bd433c4`，MIT 许可证）。本包方法外委 long-story-craft，可借鉴的长篇方法已改写进 LSC `references/oh-story-craft-supplement.md`（LSC v1.9.0），本包只新增 `references/oh-story-pointers.md`：按专家列出何时读 LSC 补充页的哪几节，以及「先问作者」事项写进交接单等待决问题等调度用法。
+- `SKILL.md` 参考文件索引加入口，版本升至 1.7.0。`README.md` 加一行说明。
+- 未改脚本、AI 档位、平台矩阵与专家卡；不代发、不洗稿的边界不变。
+
 ## 1.6.1 · 2026-12-30
 - 据番茄作家课堂（https://fanqienovel.com/writer/zone/tutorial）五个栏目 314 篇公开文章及课堂内链的平台公告，新增 `references/fanqie-writer-academy.md`：平台策划加查（短故事形态、选题、书名简介标签、多书名）、黄金三章、签约与推荐验证期排期、低质与 AI 合规加查。
 - `references/platform-matrix.md` 新增第七节「番茄作家课堂补充」，只补充番茄口径，不改前六节参数和 AI 档位。
