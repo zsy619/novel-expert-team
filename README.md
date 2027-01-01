@@ -21,3 +21,5 @@
 - `examples/`：开书、续写、以及对抗性请求（洗稿、代发、隐瞒 AI）的拒绝示例
 
 不代发、不洗稿、不帮隐瞒或规避 AI 检测。平台数字只引用有来源的，查不到标未核实。
+
+2027-01-01 升级至 1.7.0：据 oh-story 萃取，新增长篇方法指针 [references/oh-story-pointers.md](references/oh-story-pointers.md)，指向 long-story-craft v1.9.0 的 `references/oh-story-craft-supplement.md`；详见 [CHANGELOG.md](CHANGELOG.md)。
